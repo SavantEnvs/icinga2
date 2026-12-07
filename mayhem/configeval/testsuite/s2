@@ -1,0 +1,1 @@
+var x = Json.encode({ a = [1, true, null, "s"] }); Json.decode(x).a[3] + Math.max(1, 2) + regex("^a.*", "abc") + match("a*", "abc") + cidr_match("10.0.0.0/8", "10.1.2.3") + range(5).join(",") + "abc".substr(1, 1) + get_time() / 0.5

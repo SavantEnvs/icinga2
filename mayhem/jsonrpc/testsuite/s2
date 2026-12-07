@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"event::SetNextCheck","params":{"host":"h","service":"s","next_check":1.7e9}}
