@@ -1,0 +1,9 @@
+GET services
+Columns: host_name description notes
+Filter: description = svc
+Filter: host_name != test-02
+Or: 2
+Negate:
+Sort: host_name desc
+Limit: 5
+OutputFormat: python

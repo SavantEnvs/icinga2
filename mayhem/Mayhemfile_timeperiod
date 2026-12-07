@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: timeperiod
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/timeperiod/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_timeperiod
+    libfuzzer: true
+    timeout: 10

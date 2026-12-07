@@ -1,0 +1,2 @@
+[170000 000] PROCESS_SERVICULT;test-00;svc;2;CRITICAL - down|load=5;1;2;0;10
+[1700000000] ACKNOWLEDGE_SVC_PROBLEM;test-01;svc;M;test-01;svc;2;1;1;admin;ack

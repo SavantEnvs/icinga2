@@ -1,0 +1,2 @@
+https://user:pass@host.example:5665/v1/objects/hosts/h%20x?filter=host.name%3D%3D%22a%22&attrs=name&attrs[]=state&pretty=1#frag
+{"attrs":["a","b"],"filter":"match(\"x*\", host.name)","joins":[]}

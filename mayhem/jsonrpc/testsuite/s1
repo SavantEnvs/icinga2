@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"event::CheckResult","params":{"host":"h","cr":{"type":"CheckResult","state":2.0,"output":"CRIT","performance_data":["load=1.5;2;3;0;10"],"exit_status":2.0,"schedule_start":1.7e9,"execution_end":1.7e9},"ts":1.7e9}}

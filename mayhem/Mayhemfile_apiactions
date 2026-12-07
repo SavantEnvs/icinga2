@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: apiactions
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/apiactions/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_apiactions
+    libfuzzer: true
+    timeout: 10

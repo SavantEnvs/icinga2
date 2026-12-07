@@ -1,0 +1,3 @@
+GET hostgroups
+Columns: name members num_services
+ResponseHeader: fixed16

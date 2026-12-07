@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: certificate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/certificate/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_certificate
+    libfuzzer: true
+    timeout: 10

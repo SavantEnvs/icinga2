@@ -1,0 +1,4 @@
+GET hosts
+Columns: host_name address check_command state
+Filter: host_name ~ test
+OutputFormat: json

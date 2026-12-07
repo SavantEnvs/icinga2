@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: livestatus
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/livestatus/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_livestatus
+    libfuzzer: true
+    timeout: 10

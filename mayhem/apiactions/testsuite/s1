@@ -1,0 +1,2 @@
+2c{"exit_status":2,"plugin_output":"CRIT","performance_data":["a=1;2;3"],"check_source":"x"}
+6c{"author":"a","comment":"ack","sticky":true,"notify":false}

@@ -1,0 +1,7 @@
+GET services
+Stats: state = 0
+Stats: avg latency
+Stats: sum execution_time
+StatsAnd: 2
+ColumnHeaders: on
+Separators: 10 59 44 124
