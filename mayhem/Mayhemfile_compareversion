@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: compareversion
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compareversion/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_compareversion
+    libfuzzer: true
+    timeout: 10

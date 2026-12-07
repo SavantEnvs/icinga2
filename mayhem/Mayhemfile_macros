@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: macros
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/macros/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_macros
+    libfuzzer: true
+    timeout: 10

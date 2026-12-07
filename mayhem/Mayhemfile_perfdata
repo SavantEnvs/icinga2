@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: perfdata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/perfdata/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_perfdata
+    libfuzzer: true
+    timeout: 10

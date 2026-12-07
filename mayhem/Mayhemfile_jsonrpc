@@ -1,0 +1,10 @@
+project: savantenvs/icinga2
+target: jsonrpc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jsonrpc/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/fuzz_jsonrpc
+    libfuzzer: true
+    timeout: 10

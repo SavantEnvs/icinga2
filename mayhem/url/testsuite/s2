@@ -1,0 +1,2 @@
+/v1/actions/schedule-downtime?type=Host
+{"start_time":1,"end_time":2,"author":"a","comment":"c","trigger_name":"t"}

@@ -1,0 +1,9 @@
+project: savantenvs/icinga2
+target: mkembedconfig
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mkembedconfig/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzzers/mkembedconfig @@ /dev/null
+    timeout: 10
